@@ -36,8 +36,8 @@ Estudante de **Ciência da Computação na UFU** (Universidade Federal de Uberl�
 ## GitHub stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=annakarolyna-ps&show_icons=true&count_private=true&theme=dracula&hide_border=false&border_radius=6" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=annakarolyna-ps&layout=compact&theme=dracula&border_radius=6" alt="Linguagens mais usadas" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=annakarolyna-ps&show_icons=true&count_private=true&theme=dracula&hide_border=false&border_radius=6&cache_seconds=86400" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=annakarolyna-ps&layout=compact&theme=dracula&border_radius=6&cache_seconds=86400" alt="Linguagens mais usadas" />
 </p>
 
 ## Contato
