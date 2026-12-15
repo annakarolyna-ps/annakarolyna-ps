@@ -12,17 +12,19 @@ Estudante de **Ciência da Computação na UFU** (Universidade Federal de Uberl�
 - Faço análise de dados com **SQL** e **PostgreSQL**
 - Estou estudando **Ciência da Computação na UFU** com foco em crescer na área de Engenharia de Dados
 
-## Linguagens e ferramentas
+## Linguagens
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,postgres,java,c,r,js,html,css,git,github,linux,vscode" alt="Python, PostgreSQL, Java, C, R, JavaScript, HTML, CSS, Git, GitHub, Linux, VS Code" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,r" alt="Python, Java, C, R" />
 </p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+## Tecnologias
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ## O que você vai encontrar por aqui
 
