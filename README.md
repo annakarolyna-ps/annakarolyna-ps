@@ -1,18 +1,16 @@
-# Olá 👋, eu sou a Anna Karolyna
+# Olá, eu sou a Anna Karolyna
 
 *Uberlândia, MG - Brasil*
 
 ---
 
 Estudante de **Ciência da Computação na UFU** (Universidade Federal de Uberlândia) e estagiária no **Instituto Rede Terra**.
-Gosto de transformar processos manuais em **automações** e dados brutos em **relatórios** que ajudam a tomar decisões.
 
 ## Sobre mim
 
 - Trabalho com automações web em **Python + Playwright**
 - Faço análise de dados com **SQL** e **PostgreSQL**
-- Estou estudando **construção de compiladores** e **engenharia de software**
-- No tempo livre leio bastante, e até criei um app para catalogar meus livros
+- Estou estudando **Ciência da Computação na UFU** com foco em crescer na área de Engenharia de Dados
 
 ## Linguagens e ferramentas
 
