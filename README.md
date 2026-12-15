@@ -32,7 +32,6 @@ Estudante de **Ciência da Computação na UFU** (Universidade Federal de Uberl�
 - **Análise de dados:** [Bolsa Família com SQL](https://github.com/annakarolyna-ps/Analise-Bolsa-Familia-SQL), análise socioeconômica dos microdados do Novo Bolsa Família (2024).
 - **Engenharia de software:** [SagaAgenda](https://github.com/annakarolyna-ps/SagaAgenda-Volkswagen), sistema de agendamento de entregas de veículos.
 - **Projeto pessoal:** [Minha Biblioteca](https://github.com/annakarolyna-ps/MinhaBiblioteca-Catalogo-Pessoal-de-Livros), app desktop para catalogar leituras, com estatísticas e metas.
-- **Acadêmico:** [Construção de Compiladores](https://github.com/annakarolyna-ps/construcao-de-compiladores), compilador desenvolvido em Java na UFU.
 
 ## GitHub stats
 
