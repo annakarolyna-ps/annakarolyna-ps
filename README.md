@@ -1,144 +1,48 @@
-<div align="center">
+# Olá 👋, eu sou a Anna Karolyna
 
-![header](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d0d0d,50:171117,100:a78bfa&text=Anna%20Karolyna&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Data%20Analytics%20%26%20Web%20Scraping&descAlignY=60&descSize=18&animation=twinkling)
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=22&duration=3200&pause=900&color=C4B5FD&center=true&vCenter=true&width=700&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+na+UFU;An%C3%A1lise+de+dados+com+Python;Automa%C3%A7%C3%B5es+web+e+relat%C3%B3rios;Bancos+de+dados+relacionais)](https://git.io/typing-svg)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=C4B5FD)](https://www.linkedin.com/in/annakarolynaps)
-[![Instagram](https://img.shields.io/badge/Instagram-0D0D0D?style=for-the-badge&logo=instagram&logoColor=C4B5FD)](https://instagram.com/_annaa.ps)
-[![Email](https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=C4B5FD)](mailto:annakarolynaptu@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=C4B5FD)](https://github.com/annakarolyna-ps)
-
-</div>
+*Uberlândia, MG - Brasil*
 
 ---
 
-### `✦ um pouco sobre mim ✦`
+Estudante de **Ciência da Computação na UFU** (Universidade Federal de Uberlândia) e estagiária no **Instituto Rede Terra**.
+Gosto de transformar processos manuais em **automações** e dados brutos em **relatórios** que ajudam a tomar decisões.
 
-Oi, eu sou a **Anna**, graduanda em Ciência da Computação, transformando processos manuais em automações e dados em relatórios.
+## Sobre mim
 
-- 🎓 **Ciência da Computação** na Universidade Federal de Uberlândia (UFU)
-- 💼 Estagiária no **Instituto Rede Terra**
-- 🐍 Foco em **Python**, análise de dados e automações web
-- 🤖 Automações com **Playwright** e geração de relatórios
-- 🗄️ Bancos de dados relacionais com **PostgreSQL**
-- 🧩 Engenharia e modelagem de software
-- 📍 Uberlândia, MG
+- Trabalho com automações web em **Python + Playwright**
+- Faço análise de dados com **SQL** e **PostgreSQL**
+- Estou estudando **construção de compiladores** e **engenharia de software**
+- No tempo livre leio bastante, e até criei um app para catalogar meus livros
 
----
+## Linguagens e ferramentas
 
-## `♡ meu stack`
+<p>
+  <img src="https://skillicons.dev/icons?i=python,postgres,java,c,r,js,html,css,git,github,linux,vscode" alt="Python, PostgreSQL, Java, C, R, JavaScript, HTML, CSS, Git, GitHub, Linux, VS Code" />
+</p>
 
-<div align="center">
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=python,r,java,c&theme=dark" height="48" alt="Python, R, Java, C" />
-<img src="https://raw.githubusercontent.com/annakarolyna-ps/annakarolyna-ps/main/assets/sql.svg" height="48" alt="SQL" />
-<img src="https://skillicons.dev/icons?i=postgres,git,github&theme=dark" height="48" alt="PostgreSQL, Git, GitHub" />
+## O que você vai encontrar por aqui
 
-</div>
+- **Automação web:** [SGA ANATER — Reprovados](https://github.com/annakarolyna-ps/SGA-ANATER-Reprovados), verificação automática de relatórios reprovados no sistema da ANATER.
+- **Análise de dados:** [Bolsa Família com SQL](https://github.com/annakarolyna-ps/Analise-Bolsa-Familia-SQL), análise socioeconômica dos microdados do Novo Bolsa Família (2024).
+- **Engenharia de software:** [SagaAgenda](https://github.com/annakarolyna-ps/SagaAgenda-Volksvagen), sistema de agendamento de entregas de veículos.
+- **Projeto pessoal:** [Minha Biblioteca](https://github.com/annakarolyna-ps/MinhaBiblioteca-Catalogo-Pessoal-de-Livros), app desktop para catalogar leituras, com estatísticas e metas.
+- **Acadêmico:** [Construção de Compiladores](https://github.com/annakarolyna-ps/construcao-de-compiladores), compilador desenvolvido em Java na UFU.
 
-<table>
-<tr>
-<td valign="top" width="50%">
+## GitHub stats
 
-### 💜 Linguagens
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=annakarolyna-ps&show_icons=true&count_private=true&theme=dracula&hide_border=false&border_radius=6" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=annakarolyna-ps&layout=compact&theme=dracula&border_radius=6" alt="Linguagens mais usadas" />
+</p>
 
-```
-Python        ████████████████████  principal
-Java          ████████████░░░░░░░░  acadêmico
-C             ███████████░░░░░░░░░  acadêmico
-R             ██████████░░░░░░░░░░  acadêmico
-```
+## Contato
 
-</td>
-<td valign="top" width="50%">
-
-### ♡ Dados & Automação
-
-```
-PostgreSQL    ████████████████░░░░  experiência
-SQL           ████████████████░░░░  experiência
-Playwright    ███████████████░░░░░  experiência
-Análise Dados ███████████████░░░░░  experiência
-```
-
-</td>
-</tr>
-</table>
-
----
-
-## `✧ projetos`
-
-Alguns dos projetos que representam minha jornada de desenvolvimento.
-
-### 🤖 SGA ANATER — Reprovados
-
-![Python](https://img.shields.io/badge/Python-A78BFA?style=flat-square&logo=python&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-171117?style=flat-square&logo=playwright&logoColor=C4B5FD)
-![Automação](https://img.shields.io/badge/Automa%C3%A7%C3%A3o-171117?style=flat-square&logoColor=C4B5FD)
-
-Automação web para verificação de relatórios reprovados no sistema SGA da ANATER, desenvolvida com Python e Playwright.
-
-🔗 [Ver repositório](https://github.com/annakarolyna-ps/SGA-ANATER-Reprovados)
-
-### 📊 Análise Bolsa Família com SQL
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-A78BFA?style=flat-square&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/PL%2FpgSQL-171117?style=flat-square&logoColor=C4B5FD)
-![Dados](https://img.shields.io/badge/Dados%20P%C3%BAblicos-171117?style=flat-square&logoColor=C4B5FD)
-
-Análise socioeconômica dos microdados públicos do Novo Bolsa Família (1º semestre de 2024) com PostgreSQL. Projeto da disciplina de Sistemas de Banco de Dados (UFU).
-
-🔗 [Ver repositório](https://github.com/annakarolyna-ps/Analise-Bolsa-Familia-SQL)
-
-### 🚗 SagaAgenda — Volkswagen
-
-![JavaScript](https://img.shields.io/badge/JavaScript-A78BFA?style=flat-square&logo=javascript&logoColor=white)
-![Engenharia de Software](https://img.shields.io/badge/Engenharia%20de%20Software-171117?style=flat-square&logoColor=C4B5FD)
-
-Sistema de agendamento de entregas de veículos desenvolvido para a Saga Volkswagen. Projeto das disciplinas de Engenharia de Software e Modelagem de Software (UFU).
-
-🔗 [Ver repositório](https://github.com/annakarolyna-ps/SagaAgenda-Volksvagen)
-
-### 📚 Minha Biblioteca — Catálogo Pessoal de Livros
-
-![Python](https://img.shields.io/badge/Python-A78BFA?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-171117?style=flat-square&logo=postgresql&logoColor=C4B5FD)
-![CustomTkinter](https://img.shields.io/badge/CustomTkinter-171117?style=flat-square&logoColor=C4B5FD)
-
-Aplicação desktop em Python para catalogar e acompanhar minha jornada de leitura, com dashboard de estatísticas, avaliações e metas anuais. Desenvolvida com CustomTkinter e PostgreSQL.
-
-🔗 [Ver repositório](https://github.com/annakarolyna-ps/MinhaBiblioteca-Catalogo-Pessoal-de-Livros)
-
----
-
-## `⌁ números`
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=annakarolyna-ps&show_icons=true&hide_border=true&count_private=true&title_color=A78BFA&icon_color=C4B5FD&text_color=E5E7EB&bg_color=00000000)
-![Linguagens mais usadas](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=annakarolyna-ps&layout=compact&hide_border=true&title_color=A78BFA&text_color=E5E7EB&bg_color=00000000)
-
-</div>
-
----
-
-## `♡ contribution garden`
-
-<div align="center">
-
-![Snake animation das contribuições](https://raw.githubusercontent.com/annakarolyna-ps/annakarolyna-ps/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
-
-<div align="center">
-
-**Python • Automação • Análise de Dados • Bancos de Dados**
-
-![footer](https://capsule-render.vercel.app/api?type=waving&height=120&color=0:a78bfa,50:171117,100:0d0d0d&section=footer)
-
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/annakarolynaps)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_annaa.ps)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:annakarolynaptu@gmail.com)
